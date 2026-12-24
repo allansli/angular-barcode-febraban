@@ -11,9 +11,9 @@
 #   scripts, or this workflow change. That is the monorepo PR check.
 #   GitHub only shows Run workflow once this file is on the default branch.
 #
-# Real publishes use npm Trusted Publishing (OIDC), not secrets.NPM_TOKEN.
-# Publish jobs keep id-token: write. Install and build stay on Node 20
-# (gulp-cssmin's clean-css calls util.isRegExp, removed in Node 24).
+# Real publishes use npm Trusted Publishing (OIDC), not a stored npm token.
+# Publish jobs keep id-token: write. Install/build stay on Node 22.22.3;
+# real publish uses Node 24 (below).
 # The real npm publish step then switches to Node 24 and installs npm@latest
 # (OIDC needs npm >= 11.5.1). setup-node registry-url is omitted: it writes
 # //registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}, and an empty token
@@ -211,11 +211,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # Node 20 matches the test jobs. Node 24 breaks gulp-cssmin (util.isRegExp).
+      # No registry-url: it writes an _authToken line that blocks the OIDC trusted-publishing exchange when no token is set.
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22.22.3
           cache: npm
 
       - name: Install dependencies (monorepo root)
@@ -276,11 +276,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # Node 20 matches the test jobs. Node 24 breaks gulp-cssmin (util.isRegExp).
+      # No registry-url: it writes an _authToken line that blocks the OIDC trusted-publishing exchange when no token is set.
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22.22.3
           cache: npm
 
       - name: Install dependencies (monorepo root)
@@ -349,11 +349,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # Node 20 matches the test jobs. Node 24 breaks gulp-cssmin (util.isRegExp).
+      # No registry-url: it writes an _authToken line that blocks the OIDC trusted-publishing exchange when no token is set.
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22.22.3
           cache: npm
 
       - name: Install dependencies (monorepo root)
@@ -422,11 +422,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # Node 20 matches the test jobs. Node 24 breaks gulp-cssmin (util.isRegExp).
+      # No registry-url: it writes an _authToken line that blocks the OIDC trusted-publishing exchange when no token is set.
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22.22.3
           cache: npm
 
       - name: Install dependencies (monorepo root)
@@ -495,11 +495,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # Node 20 matches the test jobs. Node 24 breaks gulp-cssmin (util.isRegExp).
+      # No registry-url: it writes an _authToken line that blocks the OIDC trusted-publishing exchange when no token is set.
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22.22.3
           cache: npm
 
       - name: Install dependencies (monorepo root)
