@@ -5,7 +5,7 @@ const gulp   = require("gulp");
 const concat = require("gulp-concat");
 const jshint = require("gulp-jshint");
 const uglify = require("gulp-uglify");
-const cssmin = require("gulp-cssmin");
+const cssmin = require("gulp-clean-css");
 
 function clean(done) {
   fs.rmSync("dist", { recursive: true, force: true });
