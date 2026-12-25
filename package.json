@@ -16,7 +16,17 @@
     "react",
     "vue",
     "angular",
-    "angularjs"
+    "angularjs",
+    "boleto-bancario",
+    "codigo-de-barras-boleto",
+    "boleto-barcode",
+    "brazilian-boleto",
+    "bank-slip",
+    "banco",
+    "pagamento",
+    "brasil",
+    "codigo-barras",
+    "febraban-barcode"
   ],
   "workspaces": [
     "packages/core",

@@ -1,7 +1,7 @@
 {
   "name": "@allansli/ng-barcode-febraban",
   "version": "2.0.2",
-  "description": "Angular (15+) component for Brazilian boleto ITF barcodes (Interleaved 2 of 5 / Febraban). Encodes an even-length digit string for BarcodeInterleaved2of5. Not EAN, UPC, Code 128, or a linha digitável converter.",
+  "description": "Angular (15+) component for Brazilian boleto ITF barcodes (Interleaved 2 of 5 / Febraban). Encodes an even-length digit string for BarcodeInterleaved2of5. Not EAN, UPC, Code 128, or a linha digitável converter. Código de barras de boleto bancário (Febraban/ITF, Interleaved 2 of 5).",
   "scripts": {
     "build": "ng-packagr -p ng-package.json",
     "test": "jest"
@@ -19,7 +19,17 @@
     "angular",
     "ng",
     "font-encoder",
-    "codigo-de-barras"
+    "codigo-de-barras",
+    "boleto-bancario",
+    "codigo-de-barras-boleto",
+    "boleto-barcode",
+    "brazilian-boleto",
+    "bank-slip",
+    "banco",
+    "pagamento",
+    "brasil",
+    "codigo-barras",
+    "febraban-barcode"
   ],
   "author": "Allan Martins de Paula",
   "license": "MIT",

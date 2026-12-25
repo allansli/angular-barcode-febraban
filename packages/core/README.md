@@ -1,5 +1,7 @@
 # @allansli/barcode-febraban-core
 
+[![npm version](https://img.shields.io/npm/v/@allansli/barcode-febraban-core)](https://www.npmjs.com/package/@allansli/barcode-febraban-core) [![npm downloads](https://img.shields.io/npm/dm/@allansli/barcode-febraban-core?label=npm%20downloads)](https://www.npmjs.com/package/@allansli/barcode-febraban-core) [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](../../LICENSE)
+
 Draw the barcode on a **Brazilian boleto**. That barcode is **ITF (Interleaved 2 of 5)**, the symbology **Febraban** uses for the código de barras. `@allansli/barcode-febraban-core` is the vanilla JavaScript encoder: it turns an even-length digit string into the character sequence that `BarcodeInterleaved2of5.ttf` renders as the bars.
 
 Pass digits you already have (the 44-digit código de barras is the usual input). This package does not parse a boleto, does not convert a 47-digit linha digitável into 44 digits, and does not compute the módulo-11 DAC.
