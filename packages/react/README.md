@@ -1,5 +1,7 @@
 # @allansli/react-barcode-febraban
 
+[![npm version](https://img.shields.io/npm/v/@allansli/react-barcode-febraban)](https://www.npmjs.com/package/@allansli/react-barcode-febraban) [![npm downloads](https://img.shields.io/npm/dm/@allansli/react-barcode-febraban?label=npm%20downloads)](https://www.npmjs.com/package/@allansli/react-barcode-febraban) [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](../../LICENSE)
+
 Draw the barcode on a **Brazilian boleto** in React. That barcode is **ITF (Interleaved 2 of 5)**, the symbology **Febraban** uses. `@allansli/react-barcode-febraban` encodes an even-length digit string (usually the 44-digit código de barras) and renders it with `BarcodeInterleaved2of5.ttf`.
 
 It does not convert a 47-digit linha digitável, and it does not compute the módulo-11 DAC. Encoding is [`@allansli/barcode-febraban-core`](../core/README.md). Requires **React 16.8+** (`createElement` only; the GitHub Pages demo uses React 18 `createRoot`).

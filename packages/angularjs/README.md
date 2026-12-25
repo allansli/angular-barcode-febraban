@@ -1,5 +1,7 @@
 # @allansli/angular-barcode-febraban
 
+[![npm version](https://img.shields.io/npm/v/@allansli/angular-barcode-febraban)](https://www.npmjs.com/package/@allansli/angular-barcode-febraban) [![npm downloads](https://img.shields.io/npm/dm/@allansli/angular-barcode-febraban?label=npm%20downloads)](https://www.npmjs.com/package/@allansli/angular-barcode-febraban) [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](../../LICENSE)
+
 Draw the barcode on a **Brazilian boleto** in AngularJS 1.x. That barcode is **ITF (Interleaved 2 of 5)**, the symbology **Febraban** uses. `@allansli/angular-barcode-febraban` is a directive: it encodes an even-length digit string (usually the 44-digit código de barras) and renders it with `BarcodeInterleaved2of5.ttf`.
 
 It does not convert a 47-digit linha digitável, and it does not compute the módulo-11 DAC. Encoding is [`@allansli/barcode-febraban-core`](../core/README.md). Peer: `angular` `>=1.5.0 <2`.

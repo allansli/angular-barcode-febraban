@@ -1,7 +1,7 @@
 {
   "name": "@allansli/barcode-febraban-core",
   "version": "2.0.2",
-  "description": "Vanilla JS encoder for Brazilian boleto ITF barcodes (Interleaved 2 of 5 / Febraban). Maps an even-length digit string to the BarcodeInterleaved2of5 font. Not EAN, UPC, Code 128, or a linha digitável converter.",
+  "description": "Vanilla JS encoder for Brazilian boleto ITF barcodes (Interleaved 2 of 5 / Febraban). Maps an even-length digit string to the BarcodeInterleaved2of5 font. Not EAN, UPC, Code 128, or a linha digitável converter. Código de barras de boleto bancário (Febraban/ITF, Interleaved 2 of 5).",
   "main": "src/index.js",
   "module": "src/index.esm.js",
   "types": "src/index.d.ts",
@@ -41,7 +41,17 @@
     "vanilla-core",
     "font-encoder",
     "codigo-de-barras",
-    "pure-js"
+    "pure-js",
+    "boleto-bancario",
+    "codigo-de-barras-boleto",
+    "boleto-barcode",
+    "brazilian-boleto",
+    "bank-slip",
+    "banco",
+    "pagamento",
+    "brasil",
+    "codigo-barras",
+    "febraban-barcode"
   ],
   "author": "Allan Martins de Paula",
   "license": "MIT",
